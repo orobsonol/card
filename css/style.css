@@ -139,7 +139,13 @@ body {
 }
 
 .contact {
-    margin-top: 20px;
+    margin-top: 25px;
+}
+
+.contact h3 {
+    color: var(--cor-texto);
+    font-size: 17px;
+    margin-bottom: 15px;
 }
 
 .contact  a {
@@ -158,6 +164,65 @@ body {
     color: var(--cor-texto);
     transform: translateY(-3px);
 }
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 6px;
+}
+
+.form-group label {
+    color: var(--cor-texto-secundario);
+    font-size: 13px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    background-color: #080810;
+    color: var(--cor-texto);
+
+    border: 1px solid var(--cor-roxo);
+    border-radius: 7px;
+
+    padding: 11px;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+}
+
+/*BOTÃOTECNOLOGIAS*/
+
+#toggle-technologies {
+    background-color: transparent;
+    color: var(--cor-roxo-claro);
+
+    border: 1px solid var(--cor-roxo);
+    border-radius: 6px;
+
+    padding: 7px 12px;
+    margin-bottom: 15px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#toggle-technologies:hover{
+    background-color: var(--cor-roxo);
+    color: var(--cor-texto);
+}
+
+
 
 @media (max-width: 600px) {
     body {
